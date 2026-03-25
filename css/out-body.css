@@ -1,0 +1,71 @@
+:root{
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container{
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+h1{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 14px 0;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+  
+    text-align: center;
+  margin: 10px 0 6px;
+  font-size: 28px;
+  font-family: Verdana;
+}
+
+p{
+  margin: 8px 0;
+}
+
+.jogo{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 14px 0;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+.jogo h2{
+  margin: 0 0 10px;
+  font-size: 25px;
+  font-family:Verdana;
+}
+
+.jogo img{
+  width: 100%;
+  max-width: 800px;
+  display: block;
+  margin: 10px 0 12px;
+  border-radius: 10px;
+}
+
+.jogo p{
+  color: var(--muted);
+}
+
+@media (max-width: 600px){
+  .container{ padding: 12px; }
+  h1{ font-size: 22px; }
+}
